@@ -2,20 +2,25 @@
 　画像，特徴点などのデータを格納するためのクラス
 
 ## 属性
-public:
+public:  
 private:  
-	int ID  
-	  魚眼レンズでの画像が分割されたあとの画像内でのID  
-	int camID  
-	  画像が分割画像のどの部分か指定するID  
-	cv::Mat img  
-	  画像データを行列として格納する  
-	std::string name
-	  画像ファイルの名前
-	std::vector\<Feature\> points
-	  画像が持つ特徴点のデータのリスト．要素ごとに，特徴点のIDと2次元座標を持つ．  
-	int rows,cols
-	  画像のピクセル数
+* int ID  
+    魚眼レンズでの画像が分割されたあとの画像内でのID  
+
+* int camID  
+    画像が分割画像のどの部分か指定するID
+
+* cv::Mat img  
+    画像データを行列として格納する  
+
+* std::string name  
+    画像ファイルの名前
+	
+* std::vector\<Feature\> points  
+    画像が持つ特徴点のデータのリスト．要素ごとに，特徴点のIDと2次元座標を持つ．  
+	
+* int rows,cols  
+    画像のピクセル数
 
 
 ## メソッド
