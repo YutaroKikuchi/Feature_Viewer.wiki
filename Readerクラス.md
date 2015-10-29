@@ -3,8 +3,25 @@ nvmファイルから画像のパスと特徴点のデータを読み取り，�
 ##属性の説明
 * std::string imgpath  
     画像のパス  
+
 * std::string nvmpath  
     nvmファイルのパス
+
+* unsigned long int currentID  
+    各画像に割り振られるID．nvmファイルには記されていないため，ソース上で割り振る．
+
+* unsigned long int prevID  
+    特徴点データを画像データに紐付けするために用いる
+
+* unsigned long int currentFeatureID  
+    各特徴点に割り振られるID
+
+* std::vector<std::string> FeatureData  
+    nvmファイルから取得した特徴点データをstring型として一時的に格納する
+    
+public:  
+* std::vector<ImageKeeper> ik  
+    nvmファイルから取得した画像のデータをImageKeeper形式で格納する
 
 ##メソッドの説明
 * `void setImg(int startline, int endline)`  
