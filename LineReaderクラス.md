@@ -23,7 +23,3 @@ public:
 * `int getNumOfModel()`  
  分断されたモデルの数を返す．
 
-private:  
-* `bool isStartLine(int size, int presize)`  
-  size:現在の
-
