@@ -1,6 +1,11 @@
 #Readerクラス
 nvmファイルから画像のパスと特徴点のデータを読み取り，保存します．
 ##属性の説明
+* std::string imgpath  
+    画像のパス  
+* std::string nvmpath  
+    nvmファイルのパス
+
 ##メソッドの説明
 * `void setImg(int startline, int endline)`  
     * startline: nvmファイルで画像データが表示される最初の行  
