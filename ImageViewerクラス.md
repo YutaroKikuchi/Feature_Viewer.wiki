@@ -7,3 +7,11 @@
     描写する軌跡の長さを定義する．
 
 ## メソッド
+* void setWindow()  
+    表示するウィンドウの設定を行う
+
+* `int ImageViewer::showImgsTheta(std::vector<ImageKeeper> &imgs, std::vector<ImageKeeper> &preimgs)`  
+    * std::vecotr<ImageKeeper> imgs  
+    * std::vector<ImageKeeper> preimgs  
+
+    
