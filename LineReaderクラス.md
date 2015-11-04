@@ -9,7 +9,7 @@ public:
 * std::vector<int> startFeature  
  特徴点データを記している箇所の最初の行数  
 * std::vector<int> endFeature  
- 特徴点データを記している箇所の最初の行数  
+ 特徴点データを記している箇所の最後の行数  
 
 private:  
 * string nvmpath  
@@ -18,8 +18,10 @@ private:
 ## メソッドについて
 public:
 * `void setLineNo()`  
- nvmファイルを読み込み，画像データの箇所と特徴点データの箇所を検出する  
- 出力はstartImg,endImg,startFeature,endFeature  
+
+nvmファイルを読み込み，画像データの記述が始まる行と終わる行，特徴点データの記述が始まる行と終わる行を検出する  
+出力はstartImg,endImg,startFeature,endFeatureに出力する  
 * `int getNumOfModel()`  
- 分断されたモデルの数を返す．
+
+分断されたモデルの数を返す．
 
