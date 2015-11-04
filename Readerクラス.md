@@ -44,3 +44,13 @@ public:
 
     例）cam = 3 id = 18　出会った場合，ファイル名が"0018-03.jpg"のImageKeeperが返される.引数から特定の画像と特徴点データをImageKeeper型として返す．
 
+* `string getfileName(string in)`  
+    * in: 画像データを記述した行の文字列
+
+    画像データを記述してある文字列から,画像データのファイル名だけを抜き取り,文字列として返す.
+
+* `void splitFeatureData(string in, vector<string> &FeatureData)`  
+    * in: 特徴点データを記述した行の文字列
+    * FeatureData: 特徴点データをstringで記述する
+
+    特徴点データを行単位で入力し,それぞれの値をベクトルFeatureDataに分割する。
