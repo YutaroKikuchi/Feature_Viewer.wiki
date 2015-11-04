@@ -18,6 +18,9 @@ nvmファイルから画像のパスと特徴点のデータを読み取り，�
 
 * std::vector<std::string> FeatureData  
     nvmファイルから取得した特徴点データをstring型として一時的に格納する
+
+* `int modelID`  
+    断裂した各モデルに割り振られるID．nvmファイルには記されていないため，ソース上で割り振る
     
 public:  
 * std::vector<ImageKeeper> ik  
