@@ -23,7 +23,7 @@ nvmファイルから画像のパスと特徴点のデータを読み取り，�
     断裂した各モデルに割り振られるID．nvmファイルには記されていないため，ソース上で割り振る
     
 public:  
-* std::vector<ImageKeeper> ik  
+* std::vector/<ImageKeeper/> ik  
     nvmファイルから取得した画像のデータをImageKeeper形式で格納する
 
 ##メソッドの説明
