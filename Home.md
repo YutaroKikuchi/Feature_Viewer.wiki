@@ -12,3 +12,5 @@ nvmファイルから特徴点を読み込んで特徴点とその時間ごと�
 [Readerクラス](https://github.com/YutaroKikuchi/FeatureViewerForUbuntu/wiki/Reader%E3%82%AF%E3%83%A9%E3%82%B9)
 
 [Drawerクラス](https://github.com/YutaroKikuchi/FeatureViewerForUbuntu/wiki/Drawer%E3%82%AF%E3%83%A9%E3%82%B9)
+
+[ImageViewerクラス](https://github.com/YutaroKikuchi/FeatureViewerForUbuntu/wiki/ImageViewer%E3%82%AF%E3%83%A9%E3%82%B9)
