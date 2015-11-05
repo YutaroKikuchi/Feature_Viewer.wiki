@@ -10,6 +10,9 @@ private:
 * int camID  
     画像が分割画像のどの部分か指定するID
 
+* int ModelID
+    画像はどのモデルに属しているか指定するID
+
 * cv::Mat img  
     画像データを行列として格納する  
 
@@ -37,6 +40,12 @@ public:
 
 * `int getCamID()`  
 	属性`camID`のgetter
+
+* `void setModelID(int in)`  
+        属性`ModelID`のsetter
+
+* `int getModelID()`  
+        属性`ModelID`のgetter
 
 * `void setIMG(cv::Mat in)`  
 	属性`img`のsetter  
