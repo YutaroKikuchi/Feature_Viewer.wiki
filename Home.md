@@ -1,4 +1,4 @@
-## Welcome to the FeatureViewerForUbuntu wiki!
+## Welcome to the FeatureViewer wiki!
 
 nvmファイルから特徴点を読み込んで特徴点とその時間ごとの軌跡を表示します．
 
