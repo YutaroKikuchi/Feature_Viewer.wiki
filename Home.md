@@ -1,8 +1,8 @@
-##Welcome to the FeatureViewerForUbuntu wiki!
+## Welcome to the FeatureViewerForUbuntu wiki!
 
 nvmファイルから特徴点を読み込んで特徴点とその時間ごとの軌跡を表示します．
 
-##Contents
+## Contents
 [概要](https://github.com/YutaroKikuchi/FeatureViewerForUbuntu/wiki/%E6%A6%82%E8%A6%81)
 
 [ImageKeeperクラス](https://github.com/YutaroKikuchi/FeatureViewerForUbuntu/wiki/ImageKeeper%E3%82%AF%E3%83%A9%E3%82%B9)
