@@ -1,6 +1,6 @@
-#Readerクラス
+# Readerクラス
 nvmファイルから画像のパスと特徴点のデータを読み取り，保存します．
-##属性の説明
+## 属性の説明
 * std::string imgpath  
     画像のパス  
 
@@ -26,7 +26,7 @@ public:
 * std::vector\<ImageKeeper\> ik  
     nvmファイルから取得した画像のデータをImageKeeper形式で格納する
 
-##メソッドの説明
+## メソッドの説明
 * `void setImg(int startline, int endline)`  
     * startline: nvmファイルで画像データが表示される最初の行  
     * endliine:  nvmファイルで画像データの最後の行  
